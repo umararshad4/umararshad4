@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Umar Arshad — Full-stack developer</title>
+  <desc id="description">Web applications, AI workflows and developer tools. A simple diagram connects interface, API and data layers.</desc>
+  <rect width="1200" height="300" rx="18" fill="#101D28"/>
+  <path d="M64 61H88" stroke="#8BC4B6" stroke-width="3"/>
+  <text x="103" y="67" fill="#8BC4B6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="2.6">FULL-STACK DEVELOPER</text>
+  <text x="60" y="157" fill="#F7F2E9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="78" font-weight="650" letter-spacing="-3.5">Umar Arshad</text>
+  <text x="64" y="211" fill="#C3C9CA" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" letter-spacing="-.3">Web applications, AI workflows &amp; developer tools.</text>
+  <path d="M64 251H748" stroke="#2B3A44"/>
+  <g aria-hidden="true" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="1.5">
+    <path d="M875 89H857V211H875" fill="none" stroke="#44675F" stroke-width="1.5"/>
+    <path d="M857 150H875" stroke="#44675F" stroke-width="1.5"/>
+    <circle cx="857" cy="150" r="3.5" fill="#8BC4B6"/>
+    <rect x="875" y="61" width="251" height="56" rx="9" fill="#1B2D36" stroke="#45695F"/>
+    <text x="896" y="95" fill="#A4D2C6">UI</text>
+    <path d="M964 83H1104M964 95H1068" stroke="#45645F" stroke-width="3" stroke-linecap="round"/>
+    <rect x="875" y="122" width="251" height="56" rx="9" fill="#152631" stroke="#344953"/>
+    <text x="896" y="156" fill="#DBDFDA">API</text>
+    <path d="M964 144H1082M964 156H1104" stroke="#354E58" stroke-width="3" stroke-linecap="round"/>
+    <rect x="875" y="183" width="251" height="56" rx="9" fill="#15232E" stroke="#2E424D"/>
+    <text x="896" y="217" fill="#AEBBBC">DATA</text>
+    <path d="M964 205H1104M964 217H1045" stroke="#314651" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
