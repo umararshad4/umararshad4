@@ -3,38 +3,71 @@
 </p>
 
 <p align="center">
-  <a href="https://umar-product-studio.vercel.app"><strong>Portfolio & case studies</strong></a>
-  &nbsp; · &nbsp;
+  <a href="https://umar-product-studio.vercel.app"><strong>Explore my work ↗</strong></a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/umararshad4/">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:mumararshad4444@gmail.com">Get in touch</a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="mailto:mumararshad4444@gmail.com">Let's talk</a>
 </p>
 
-I'm a full-stack developer based in Lahore, Pakistan. I help founders and teams build web applications, from the interface and backend to deployment. My work includes review platforms, healthcare interfaces, AI-assisted workflows, and independent apps.
+<br />
 
-**React · Next.js · TypeScript · Python · Django · Node.js · Express**
+I'm a full-stack developer in Lahore, Pakistan. I work with founders and teams on web applications, AI-assisted workflows, and independent tools, from the interface and API to deployment.
 
-### Selected product work
+<p>
+  <code>React</code> &nbsp; <code>Next.js</code> &nbsp; <code>TypeScript</code> &nbsp; <code>Python</code> &nbsp; <code>Django</code> &nbsp; <code>Node.js</code> &nbsp; <code>Express</code>
+</p>
 
-| Product | My contribution |
-| :--- | :--- |
-| [BookLens](https://mosaiq-booklens.argosmultilingual.com/) | Full-stack work on book-review workflows, AI query handoff to human reviewers, deadlines, and delivery. |
-| [MosAIQ LQA](https://www.argosmultilingual.com/argos-mosaiq-lqa) | Review interfaces, prompt-testing and processing-progress experiences, and vendor workflows. |
-| [Apka Muaalij](https://www.apkamuaalij.com/) | Healthcare frontend, appointment and consultation interfaces, dashboards, and payment integrations. |
-| [Prompt Privacy](https://www.promptprivacy.com/) | Live voice interfaces, speech-to-text and text-to-speech integration, and Agent Studio frontend work. |
+<br />
 
-These are contributions to team products. [My portfolio](https://umar-product-studio.vercel.app) explains the scope of each project.
+## Selected work
 
-### Building independently
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>BOOK REVIEW · FULL STACK</sub>
+      <h3><a href="https://mosaiq-booklens.argosmultilingual.com/">BookLens ↗</a></h3>
+      <p>Book-review workflows, AI query handoff to human reviewers, deadlines, and delivery.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>LANGUAGE QUALITY · FRONTEND</sub>
+      <h3><a href="https://www.argosmultilingual.com/argos-mosaiq-lqa">MosAIQ LQA ↗</a></h3>
+      <p>Review interfaces, prompt testing, processing progress, and vendor workflows.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>HEALTHCARE · FRONTEND</sub>
+      <h3><a href="https://www.apkamuaalij.com/">Apka Muaalij ↗</a></h3>
+      <p>Appointment and consultation interfaces, doctor and patient dashboards, and payment integrations.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>AI WORKSPACE · FRONTEND</sub>
+      <h3><a href="https://www.promptprivacy.com/">Prompt Privacy ↗</a></h3>
+      <p>Live voice interfaces, speech-to-text and text-to-speech integration, and Agent Studio.</p>
+    </td>
+  </tr>
+</table>
+
+<sub>My contributions to team products. <a href="https://umar-product-studio.vercel.app">Read the case studies</a> for individual project scope.</sub>
+
+<br />
+<br />
+
+## From my own workshop
 
 I'm building [Zore](https://zore-platform.vercel.app/), a home for my apps and practical tools, with source and release availability listed for each project.
 
-- [Tyland](https://github.com/umararshad4/cova) brings music controls and live activities to the Mac notch, built with SwiftUI and AppKit.
-- [Skills Hub](https://github.com/umararshad4/skills-hub) brings engineering skills and local checks into an AI-assisted development workflow.
-- [Django Backend Field Manual](https://github.com/umararshad4/django-backend-field-manual) is a browsable learning reference for Django backend development.
+- [Tyland](https://github.com/umararshad4/cova) · Music controls and live activities for the Mac notch. SwiftUI and AppKit.
+- [Skills Hub](https://github.com/umararshad4/skills-hub) · Engineering skills, coding-agent coordination, and local checks.
+- [Django Backend Field Manual](https://github.com/umararshad4/django-backend-field-manual) · A browsable reference for Django backend development.
 
-### Have a product to build?
+<br />
 
-I'm open to freelance full-stack projects and agency collaborations: new applications, dashboards, API integrations, and improvements to existing products.
+---
 
-[**Tell me what you're building →**](mailto:mumararshad4444@gmail.com) · [See my work](https://umar-product-studio.vercel.app)
+<h2 align="center">Let's build something useful.</h2>
+
+<p align="center">Open to freelance full-stack projects and agency collaborations.<br />Web applications, dashboards, APIs, and improvements to existing products.</p>
+
+<p align="center"><a href="mailto:mumararshad4444@gmail.com"><strong>Tell me about your project ↗</strong></a></p>
