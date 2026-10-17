@@ -58,6 +58,7 @@ I'm a full-stack developer in Lahore, Pakistan. I work with founders and teams o
 
 I'm building [Zore](https://zore-platform.vercel.app/), a home for my apps and practical tools, with source and release availability listed for each project.
 
+- [honey-stack](https://github.com/umararshad4/honey-stack) · One always-on toolkit for Claude Code and Codex that learns from every session.
 - [Tyland](https://github.com/umararshad4/cova) · Music controls and live activities for the Mac notch. SwiftUI and AppKit.
 - [Skills Hub](https://github.com/umararshad4/skills-hub) · Engineering skills, coding-agent coordination, and local checks.
 - [Django Backend Field Manual](https://github.com/umararshad4/django-backend-field-manual) · A browsable reference for Django backend development.
