@@ -5,8 +5,6 @@
 <p align="center">
   <a href="https://umar-product-studio.vercel.app"><strong>Explore my work ↗</strong></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/umararshad4/">LinkedIn</a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="mailto:mumararshad4444@gmail.com">Let's talk</a>
 </p>
 
